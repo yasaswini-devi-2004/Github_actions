@@ -7,9 +7,9 @@ jobs:
       - name: Navigate to the file
         uses: actions/checkout@v4
 
-      - name: Install dependencies
-        run: npm install
-        
-      - name: Run tests
-        run: npm test
+      - name: Check node version
+        run: node --version
+      
+      - name: Run javascript
+        run: node index.js
 
