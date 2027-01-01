@@ -1,0 +1,15 @@
+name: Validate Workflow
+on: push
+jobs:
+  validate-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Navigate to the file
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: npm install
+        
+      - name: Run tests
+        run: npm test
+
